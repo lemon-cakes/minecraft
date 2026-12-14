@@ -1,0 +1,6 @@
+# 玩家名称到UUID的映射表
+# 格式: 玩家名称=UUID
+fee2pay=004b46dc-5a6e-37c3-86aa-6e87765572b8
+rainyday=f31b193f-24fb-3155-84f9-94190d959e21
+captain_alyssa_=2fc9d562-b56c-32e9-af3c-3e1782767c0b
+mannyisshort=a728f930-04de-3d5e-b800-4948edd7df3a

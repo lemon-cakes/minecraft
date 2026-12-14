@@ -1,0 +1,26 @@
+{
+  "generateIsland": true,
+  "preset": "CLASSIC",
+  "preselectWorldType": true,
+  "islandHeight": 64,
+  "grassTop": true,
+  "treeType": "OAK",
+  "islandRadius": 4,
+  "islandDepth": 3,
+  "treesMin": 1,
+  "treesMax": 1,
+  "chest": true,
+  "chestItems": [
+    "minecraft:ice 2",
+    "minecraft:lava_bucket 1",
+    "minecraft:bone_meal 8",
+    "minecraft:melon_seeds 1",
+    "minecraft:pumpkin_seeds 1",
+    "minecraft:sugar_cane 1",
+    "minecraft:cactus 1",
+    "minecraft:brown_mushroom 1",
+    "minecraft:red_mushroom 1",
+    "minecraft:oak_sapling 1"
+  ],
+  "setWorldSpawn": true
+}
